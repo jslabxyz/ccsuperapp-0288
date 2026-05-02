@@ -1,0 +1,861 @@
+[
+  {
+    "name": "Canal Walk (Halaal)",
+    "url": "https://www.ubereats.com/za/store/colcacchio-canal-walk-halaal/fCeY153zXCWhpiq2ng8aVg",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": 100,
+        "ratingCount": 3,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Foreshore",
+    "url": "https://www.ubereats.com/za/store/colcacchio-foreshore/QL1PW9InT-enavj08xZb0Q",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": 100,
+        "ratingCount": 3,
+        "description": "A simple cheesy classic paired with bold tandoori flavours. Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": 100,
+        "ratingCount": 4,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": 66,
+        "ratingCount": 3,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Cavendish",
+    "url": "https://www.ubereats.com/za/store/colcacchio-cavendish/9PFNqm9LRQaQAuidJ3QbmQ",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Camps Bay",
+    "url": "https://www.ubereats.com/za/store/colcacchio-camps-bay/jZNRnpu8VKuYrJNVehTG9A",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Meadowridge",
+    "url": "https://www.ubereats.com/za/store/colcacchio-meadowridge/SAMQlIbRT3GVcO6QW0j2QA",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": 100,
+        "ratingCount": 3,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Willowbridge",
+    "url": "https://www.ubereats.com/za/store/colcacchio-willowbridge/hLvAYxHdTdy1qg5-nN-oVQ",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": 100,
+        "ratingCount": 3,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Stellenbosch",
+    "url": "https://www.ubereats.com/za/store/colcacchio-stellenbosch/CXxAS9j1WyqCUxZlGrYW6w",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": 66,
+        "ratingCount": 3,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Durbanville",
+    "url": "https://www.ubereats.com/za/store/colcacchio-durbanville/x9I07y3SVfuWUDyhnz-8Uw",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": 66,
+        "ratingCount": 3,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Blouberg",
+    "url": "https://www.ubereats.com/za/store/colcacchio-blouberg/PFYv7xxlX4KWsedHWF3tDw",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Belvedere Square",
+    "url": "https://www.ubereats.com/za/store/colcacchio-belvedere-square/8Bf1ZhPPRAOBRvuzmY6vDQ",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": 100,
+        "ratingCount": 3,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Paardevlei",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-paardevlei/3Wx_PuBcUmyKLnmkHJFAnA",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Westlake",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-westlake/yoUAPkXmVMG59qBfX3z_5A",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Haasendal",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-haasendal/Cz4wsV5DUGipg4Ud0C5-8g",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Old Biscuit Mill",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-old-biscuit-mill/GFmKEcQuXuSEfcn5zojTng",
+    "province": "Western Cape",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Montecasino",
+    "url": "https://www.ubereats.com/za/store/colcacchio-fourways-montecasino/kzCiJmRWXS-xE06xfVHDug",
+    "province": "Gauteng",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Bryanston",
+    "url": "https://www.ubereats.com/za/store/colcacchio-bryanston/AULptHMKSzmJsjHU15j0WA",
+    "province": "Gauteng",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Brooklyn",
+    "url": "https://www.ubereats.com/za/store/colcacchio-brooklyn/f_h2d3VPU1KtD2CgkSo4wg",
+    "province": "Gauteng",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with bold tandoori flavours. Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Northcliff",
+    "url": "https://www.ubereats.com/za/store/colcacchio-northcliff/g2loeWVhREmvrE5mWM_VZw",
+    "province": "Gauteng",
+    "promos": [],
+    "noPromos": true,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Benmore",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-benmore/oxM5bWGyT1aBGigGAfWc1Q",
+    "province": "Gauteng",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Waterfall",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-waterfall/xZURGPcfS6qBmWNfPbuvgQ",
+    "province": "Gauteng",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Dainfern",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-dainfern/oVpo3Z9cSx-Di-_4XestLg",
+    "province": "Gauteng",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Atholl Square",
+    "url": "https://www.ubereats.com/za/store/colcacchio-atholl-square/DRRvJRiRVSCYcakjwFoLgg",
+    "province": "Gauteng",
+    "promos": [],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "Florida Road",
+    "url": "https://www.ubereats.com/za/store/colcacchio-florida-road/nUeWb_a0WsiqxfBsRKyEEQ",
+    "province": "KwaZulu-Natal",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with bold tandoori flavours. Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Mackeurtan",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-mackeurtan/3evDw3xuVZCBVE6LCuaJmQ",
+    "province": "KwaZulu-Natal",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Hillcrest",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-hillcrest/0hoGZqblX5222-3ZLAuRkg",
+    "province": "KwaZulu-Natal",
+    "promos": [
+      {
+        "name": "Cheezy Margherita & Ruspante Combo",
+        "price": "R 314",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A simple cheesy classic paired with tandoori chicken flavours Cheezy Margherita: Tomato base, mozzarella, herbs."
+      },
+      {
+        "name": "Esotica & Tikka Twist Combo",
+        "price": "R 328",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A sweet-meets-spicy pairing. Esotica: Ham, pineapple."
+      },
+      {
+        "name": "Mexicana & Regina Combo",
+        "price": "R 360",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A creamy, spicy favourite matched with a well-loved classic. Mexicana: B\u00e9chamel sauce, beef mince, mozzarella, cheddar, rosso onion, jalape\u00f1o peppers."
+      },
+      {
+        "name": "Norm's Pralina & Ragazzo Combo",
+        "price": "R 404",
+        "ratingPct": null,
+        "ratingCount": null,
+        "description": "A combo featuring one veg-forward favourite and one hearty meat classic. Norm\u2019s Pralina: Butternut & tomato base, roasted butternut, chilli, feta, pumpkin seed praline, rocket."
+      }
+    ],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  },
+  {
+    "name": "GO Salt Rock",
+    "url": "https://www.ubereats.com/za/store/colcacchio-go-salt-rock",
+    "province": "KwaZulu-Natal",
+    "promos": [],
+    "noPromos": false,
+    "error": false,
+    "scrapedAt": "2026-04-26T22:00:00.000Z"
+  }
+]
